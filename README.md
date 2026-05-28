@@ -1,56 +1,45 @@
 # 📚 AI-Powered NLP Book Recommendation System
 
-An intelligent book recommendation website built using NLP, semantic similarity, and transformer embeddings.  
-The system recommends books based on user preferences, mood, and genre using AI-powered semantic search.
+An AI-based semantic book recommendation website built using NLP, Sentence Transformers, Cosine Similarity, and Streamlit.
+
+The system understands user preferences using Natural Language Processing and recommends books based on semantic similarity and genre understanding.
 
 ---
 
-# 🚀 Features
+# Features
 
-✅ NLP-Based Semantic Recommendation  
-✅ Mood-Based Book Suggestions  
-✅ Genre Filtering for Beginners  
-✅ Transformer Embeddings  
-✅ Cosine Similarity Ranking  
-✅ Real-Time Book Recommendations  
-✅ Interactive Streamlit UI  
-✅ Dynamic Book Covers  
-✅ Duplicate Book Removal  
-✅ Personalized Recommendation Experience
+* Personalized book recommendations
+* NLP-based semantic understanding
+* Transformer embeddings using Sentence Transformers
+* Mood and genre-based recommendation
+* Interactive Streamlit website UI
+* Book data fetched using OpenLibrary API
+* Cosine similarity ranking
+* Modern responsive UI
 
 ---
 
-# 🧠 How It Works
+# Technologies Used
 
-1. User enters book preferences
-2. System detects mood from text
-3. Genre filter improves recommendation quality
-4. NLP transformer converts text into embeddings
-5. Cosine similarity ranks books semantically
-6. Top matching books are displayed
-
----
-
-# 🛠️ Technologies Used
-
-- Python
-- Streamlit
-- Sentence Transformers
-- Scikit-learn
-- NumPy
-- Open Library API
-- NLP
-- Cosine Similarity
-- REST API
+* Python
+* Streamlit
+* Sentence Transformers
+* Scikit-learn
+* OpenLibrary API
+* NLP
+* Cosine Similarity
+* Transformers
 
 ---
 
 # 📂 Project Structure
 
 ```bash
-Book_Recommender/
+Book_recommender/
 │
 ├── app.py
+├── requirements.txt
+├── README.md
 │
 ├── api/
 │   └── google_books.py
@@ -60,12 +49,72 @@ Book_Recommender/
 │
 ├── nlp/
 │   ├── embeddings.py
-│   ├── similarity.py
 │   └── mood_analysis.py
 │
-├── assets/
-│   └── background.jpg
+├── utils/
+│   └── genre_detector.py
 │
-├── requirements.txt
-│
-└── README.md
+└── assets/
+    └── background.jpg
+```
+
+---
+
+# Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/AI-NLP-Book-Recommendation-System.git
+```
+
+Move into the project folder:
+
+```bash
+cd AI-NLP-Book-Recommendation-System
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# ▶️ Run the Project
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 🧠 How It Works
+
+1. User enters book preferences
+2. NLP analyzes the input
+3. Sentence Transformers create semantic embeddings
+4. OpenLibrary API fetches books
+5. Cosine similarity ranks books
+6. Top recommendations are displayed
+
+---
+
+# 🚀 Future Improvements
+
+* Gemini API integration
+* Better semantic search
+* User login system
+* Personalized recommendation history
+* Vector database integration
+* Collaborative filtering
+* Advanced UI animations
+
+---
+
+# 👨‍💻 Author
+
+Kuntal Dhake
+
+MSc Data Science Student
